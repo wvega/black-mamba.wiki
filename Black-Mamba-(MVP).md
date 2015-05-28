@@ -13,10 +13,36 @@
 
 ## Models
 
-1. Item.
-2. Item Variation.
-3. Brand.
-4. Store.
+### Brand
+
+- id
+- name
+
+### Store
+
+- id
+- name
+- location
+
+### Item
+
+- id
+- name (Suavizante)
+
+### Item Variation
+
+- id
+- item (ref)
+- name
+- description?
+- brand (ref)
+- presentation_amount (weight, units)
+- presentation_unit
+
+### Item Variation Purchase
+
+- store (ref)
+- price
 
 ## Questions
 
