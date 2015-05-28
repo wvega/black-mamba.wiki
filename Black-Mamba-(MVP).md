@@ -44,10 +44,29 @@
 - store (ref)
 - price
 
+## Components
+
+- BlackMamba
+    - NavigatorIOS
+        - ItemsList
+        - ItemVaraitionsList
+        - ItemVariationDetails
+
+- ItemsList
+    - ListView
+
+- ItemVariationsList
+    - ListView
+
+- ItemVariationDetails
+    - Details
+    - ListView
+        - ItemVariationPurchaseRow
+
 ## Questions
 
 1. How to model Presentation? Examples of presentation are: 1 litre, 200 grams, 2 kg, 6 units.
 
 ## Ideas for the Future
 
-1. Item Variations should ordered from most cost-effective to less cost-effective. For example, it is cheaper to buy a 500 grams bag if you pay $0.05 for each gram than a 250 grams bag paying $0.07 for each gram.
+1. Item Variations should be ordered from most cost-effective to less cost-effective. For example, it is cheaper to buy a 500 grams bag if you pay $0.05 for each gram than a 250 grams bag paying $0.07 for each gram.
