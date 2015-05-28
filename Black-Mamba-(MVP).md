@@ -1,7 +1,7 @@
 ## UI Description
 
 1. The first screen shows the list of Items.
-2. Swipping to Left or Tapping an Item in the List opens the detailed view of that Item showing available Item Variations.
+2. Tapping an Item in the List opens the detailed view of that Item showing available Item Variations.
     1. An Item Variation is the combination of a Brand, Presentation (Weight, Units), Price and Store.
     2. Tapping the Add icon in the Navigation Bar opens the screen to add a new Item Variation.
         1. User should add, in order, Presentation, Price, Store and Brand.
